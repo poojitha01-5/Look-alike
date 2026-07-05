@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
+
+:root {
+  /* Cartoon Color System (Bright, saturated, high contrast) */
+  --bg-primary: #fff8e7;
+  --bg-secondary: #ffedc2;
+  --text-dark: #2d261b;
+  --text-light: #ffffff;
+  
+  --color-banana: #ffd214;
+  --color-monkey: #8d5b34;
+  --color-accent-orange: #ff6b35;
+  --color-accent-purple: #9c27b0;
+  --color-accent-blue: #00bbf9;
+  --color-accent-green: #00f5d4;
+  
+  --shadow-flat: 0 4px 0px var(--text-dark);
+  --shadow-bubble: 0 10px 0px var(--text-dark);
+  --shadow-active: 0 2px 0px var(--text-dark);
+  
+  --border-thick: 4px solid var(--text-dark);
+  --border-thin: 2px solid var(--text-dark);
+  --border-radius-cartoon: 24px;
+  --border-radius-button: 16px;
+  
+  --font-cartoon: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+  
+  font-family: var(--font-cartoon);
+  color: var(--text-dark);
+  background: var(--bg-primary);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Dark Mode Override (Sleek Cartoon Dark Mode) */
+.dark-mode {
+  --bg-primary: #1e1b24;
+  --bg-secondary: #2d253a;
+  --text-dark: #fbf9ff;
+  --text-light: #121016;
+  
+  --color-banana: #fcd34d;
+  --color-monkey: #d97706;
+  --color-accent-orange: #f97316;
+  --color-accent-purple: #a855f7;
+  --color-accent-blue: #38bdf8;
+  --color-accent-green: #34d399;
+  
+  --shadow-flat: 0 4px 0px #000;
+  --shadow-bubble: 0 10px 0px #000;
+  --shadow-active: 0 2px 0px #000;
+  
+  --border-thick: 4px solid #000;
+  --border-thin: 2px solid #000;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-cartoon);
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(var(--bg-secondary) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Global Animations */
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+@keyframes rubberBand {
+  0% { transform: scale(1); }
+  30% { transform: scaleX(1.25) scaleY(0.75); }
+  40% { transform: scaleX(0.75) scaleY(1.25); }
+  50% { transform: scaleX(1.15) scaleY(0.85); }
+  65% { transform: scaleX(0.95) scaleY(1.05); }
+  75% { transform: scaleX(1.05) scaleY(0.95); }
+  100% { transform: scale(1); }
+}
+
+@keyframes screenShake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  10% { transform: translate(-5px, -5px) rotate(-1deg); }
+  20% { transform: translate(5px, 5px) rotate(1deg); }
+  30% { transform: translate(-5px, 5px) rotate(-1deg); }
+  40% { transform: translate(5px, -5px) rotate(1deg); }
+  50% { transform: translate(-3px, 3px) rotate(0deg); }
+  60% { transform: translate(3px, -3px) rotate(1deg); }
+  70% { transform: translate(-5px, 5px) rotate(-1deg); }
+  80% { transform: translate(5px, -5px) rotate(1deg); }
+  90% { transform: translate(-3px, -3px) rotate(0deg); }
+}
+
+@keyframes flash {
+  0% { background-color: rgba(255, 255, 255, 0); }
+  10% { background-color: rgba(255, 255, 255, 0.95); }
+  100% { background-color: rgba(255, 255, 255, 0); }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  80% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { filter: drop-shadow(0 0 5px rgba(255, 210, 20, 0.6)); }
+  50% { filter: drop-shadow(0 0 20px rgba(255, 210, 20, 0.9)); }
+}
+
+@keyframes progressStripe {
+  from { background-position: 40px 0; }
+  to { background-position: 0 0; }
+}
+
+/* Helper Animation Classes */
+.animate-wiggle {
+  animation: wiggle 0.5s ease-in-out infinite alternate;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-bounce {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.animate-rubber {
+  animation: rubberBand 0.8s ease;
+}
+
+.screen-shake-active {
+  animation: screenShake 0.4s ease-in-out infinite;
+}
+
+.flash-active {
+  animation: flash 0.5s ease-out;
+}
+
+.pop-in {
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Custom Scrollbar for cartoon aesthetic */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-left: var(--border-thin);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-banana);
+  border: var(--border-thin);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-orange);
+}

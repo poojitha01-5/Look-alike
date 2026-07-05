@@ -1,0 +1,71 @@
+// Database of cartoon look-alikes and roasts
+
+export const ANIMALS = [
+  { name: 'Chimpanzee', emoji: '🐵', badge: 'Certified Banana Consumer', soundType: 'monkey', desc: 'Expert at monkeying around and causing absolute jungle chaos.' },
+  { name: 'Orangutan', emoji: '🦧', badge: 'Philosopher of the Forest', soundType: 'monkey', desc: 'Deep thinker who prefers hanging upside down over actual exercise.' },
+  { name: 'Gorilla', emoji: '🦍', badge: 'Chief Jungle Executive', soundType: 'monkey', desc: 'Powerful posture, but secretly just wants to eat berries and chill.' },
+  { name: 'Sloth', emoji: '🦥', badge: 'Professional Nap Taker', soundType: 'sloth', desc: 'Runs at 0.001 miles per hour. Lives life in extreme slow-motion.' },
+  { name: 'Capybara', emoji: '🦦', badge: 'CEO of Chill', soundType: 'bonk', desc: 'Aggressively peaceful. Friends with all species, including crocodiles.' },
+  { name: 'Penguin', emoji: '🐧', badge: 'CEO of Madagascar', soundType: 'penguin', desc: 'Waddles with extreme authority and looks ready for a black-tie gala.' },
+  { name: 'Seal', emoji: '🦭', badge: 'Applause Machine', soundType: 'bonk', desc: 'Bounces on belly, claps for literally anything, lives for fish snacks.' },
+  { name: 'Duck', emoji: '🦆', badge: 'Grand Master of Quackery', soundType: 'quack', desc: 'Waddles constantly, demands bread crusts, yells at passing clouds.' },
+  { name: 'Llama', emoji: '🦙', badge: 'Drama Queen of the Andes', soundType: 'goat', desc: 'Master of side-eye and rocking a fabulous, fluffy hairdo.' },
+  { name: 'Alpaca', emoji: '🦙', badge: 'Fluff Lord Premium', soundType: 'goat', desc: '90% neck fluff, 10% pure, unadulterated curiosity.' },
+  { name: 'Koala', emoji: '🐨', badge: 'Eucalyptus Addict', soundType: 'sloth', desc: 'Sleeps 22 hours a day. The other 2 hours are spent looking confused.' },
+  { name: 'Goat', emoji: '🐐', badge: 'Supreme Grass Clipper', soundType: 'goat', desc: 'Will eat your homework, your shoes, and literally scream at walls.' },
+  { name: 'Owl', emoji: '🦉', badge: 'Certified Night Owl', soundType: 'magic', desc: 'Stares directly into your soul. 360-degree neck rotation.' },
+  { name: 'Red Panda', emoji: '🐼', badge: 'International Cutie Agent', soundType: 'squeak', desc: 'Stands on back legs to look threatening, but just looks adorable.' },
+  { name: 'Golden Retriever', emoji: '🐕', badge: 'Minister of Good Vibes', soundType: 'squeak', desc: 'Thinks the mailman is a guest star. 1000% pure optimism.' },
+  { name: 'Shiba Inu', emoji: '🐕', badge: 'Meme Monarch', soundType: 'bonk', desc: 'Much fluff, very dramatic, refuses to walk when it rains.' },
+  { name: 'Hamster', emoji: '🐹', badge: 'Wheel Speed Record Holder', soundType: 'squeak', desc: 'Stores an entire supermarket in cheek pouches. Runs to nowhere.' },
+  { name: 'Otter', emoji: '🦦', badge: 'Hand-Holding Enthusiast', soundType: 'squeak', desc: 'Holds hands while sleeping to not drift away. Professional swimmer.' },
+  { name: 'Raccoon', emoji: '🦝', badge: 'Trash Can Inspector', soundType: 'squeak', desc: 'Wears a permanent burglar mask. Washes cotton candy in water.' },
+  { name: 'Panda', emoji: '🐼', badge: 'Jungle Roll-Polly', soundType: 'bonk', desc: 'Rolls down hills, falls off hammocks, makes eating bamboo look hard.' }
+];
+
+export const CHARACTERS = [
+  { name: 'Shrek', emoji: '👹', badge: 'Swamp Landlord', desc: 'Appreciates onion layers, hates unexpected visitors in his swamp.' },
+  { name: 'Donkey', emoji: '🫏', badge: 'Waffle Chef', desc: 'Will stay up all night making waffles and talking about your feelings.' },
+  { name: 'King Julien', emoji: '👑', badge: 'CEO of Chaos', desc: 'Demands that everyone move their bodies immediately. Likes feet.' },
+  { name: 'Po (Kung Fu Panda)', emoji: '🐼', badge: 'Dragon Warrior (Self-Proclaimed)', desc: 'Saves the valley but is defeated by a single flight of stairs.' },
+  { name: 'Sid (Ice Age)', emoji: '🦥', badge: 'Dandelion Enthusiast', desc: 'Founding member of the fire-making club. Has a lisp of gold.' },
+  { name: 'Scrat', emoji: '🐿️', badge: 'Acorn Hoarder', desc: 'Will literally crack open tectonic plates to secure a single nut.' },
+  { name: 'Olaf', emoji: '⛄', badge: 'Warm Hug Specialist', desc: 'Likes summer, melts under pressure, nose is a target for reindeer.' },
+  { name: 'SpongeBob', emoji: '🧽', badge: 'Employee of the Month', desc: 'Lives in a pineapple, laughs like a dolphin, cooks burgers with passion.' },
+  { name: 'Patrick Star', emoji: '⭐', badge: 'Wumbo Expert', desc: 'Is mayonnaise an instrument? Lives under a rock and is proud of it.' },
+  { name: 'Minion', emoji: '🍌', badge: 'Minion of Minions', desc: 'Obsessed with ba-na-nas. Speaks fluent gibberish and wears overalls.' },
+  { name: 'Mater', emoji: '🛻', badge: 'Backward Driving Champ', desc: 'Tow truck extraordinaire. Knows exactly how to tip sleeping tractors.' },
+  { name: 'Puss in Boots', emoji: '🐱', badge: 'Professional Starrer', desc: 'Feared swordfighter who immediately disarms you with giant, teary eyes.' },
+  { name: 'Stitch', emoji: '👽', badge: 'Experiement 626', desc: 'Fluffy, blue, bulletproof, and has a strong urge to destroy model cities.' },
+  { name: 'Baymax', emoji: '🤖', badge: 'Personal Healthcare Companion', desc: 'Slow-moving marshmallow robot. Deflates with a squeaking sound.' },
+  { name: 'Donald Duck', emoji: '🦆', badge: 'Anger Management Graduate', desc: 'Refuses to wear pants, throws spectacular tantrums, hard to understand.' },
+  { name: 'Goofy', emoji: '🐶', badge: 'Hyuck Master', desc: 'Gawsh! Falls up stairs, slips on banana peels, makes goofiness look easy.' },
+  { name: 'Scooby-Doo', emoji: '🐕', badge: 'Snack Detective', desc: 'Will face terrifying ghosts for the small bribe of a Scooby Snack.' },
+  { name: 'Tom', emoji: '🐱', badge: 'Blueberry Baiter', desc: 'Schemes complex traps that inevitably blow up in his own face.' },
+  { name: 'Jerry', emoji: '🐭', badge: 'Cheese Burglar', desc: 'Tiny mouse, infinite intelligence, lives rent-free in the wall.' }
+];
+
+export const ROASTS = [
+  'The monkeys accepted your friend request on the first try.',
+  'NASA detected unusual levels of banana energy coming from your general direction.',
+  'Your selfie unlocked the Legendary "Jungle VIP" DLC expansion pack.',
+  'Even bananas are laughing at your goofy main character energy.',
+  'The local zoo just upgraded your membership to Premium VIP Member.',
+  'Shrek officially invited you to his swamp for the weekend barbecue.',
+  'King Julien has declared today a national holiday in honor of your goofiness.',
+  'A group of Madagascar penguins has started following you for tactical instructions.',
+  'The local ducks held an emergency town-hall meeting to discuss your quack-tastic smile.',
+  'The capybara council met and officially approved this selfie.',
+  'Your smile has its own gravitational field that attracts rogue bananas.',
+  'The scanning AI burst into uncontrollable digital laughter before completing the scan.',
+  'Scientists discovered a brand-new cartoon species after seeing your selfie.',
+  'Even the squirrels dropped their acorns to get a better look at this face.',
+  'The Minions held a democratic vote and elected you as their new CEO.',
+  'Cartoon physics broke completely because of the sheer silliness in this photo.',
+  'Your forehead has been certified as a landing pad for friendly cartoon ladybugs.',
+  'Your goofy energy level was clocked at 9999 Bananas. Legal limit is 500.',
+  'SpongeBob wants to hire you as his personal jellyfishing coach.',
+  'If cartoon wiggles were money, you\'d be a billionaire by now.',
+  'The alarm clock rang, but your hair decided to sleep for another three hours.',
+  'You look like you would try to sweep a dirt floor and apologize to the broom.'
+];
